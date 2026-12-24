@@ -1,3 +1,3 @@
 # Asteroids
 
-You can play the game [here](https://asteroids.davinidae.eu)
+A simple Asteorids clone using Angular and web native technologies
